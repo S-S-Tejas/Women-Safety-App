@@ -1,3 +1,5 @@
-# Women-Safety-App
-Stree Mythri - Women's Compansion
-Link to Website : https://s-s-tejas.github.io/Women-Safety-App/
+# Stree Mythri - Women's Compansion
+Women Safety App
+
+Link to Website : https://streemythri.github.io/streemythri
+App Code : https://github.com/streemythri/app
